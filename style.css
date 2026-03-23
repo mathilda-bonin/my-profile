@@ -1,0 +1,110 @@
+body{
+	background: rgb(53, 88, 114);
+	font-family: "Oswald", sans-serif;
+	width: 700px;
+  text-align: center;
+  margin: 0 auto;
+  padding: 40px;
+  justify-content: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+}
+
+.container{
+	width: 600px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.block{
+	background: white;
+  padding: 30px;
+  margin: 20px 0;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+  width: 100%;
+}
+
+.profile-picture {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+  object-fit: cover;
+}
+
+.btn-red{
+	background: rgb(127, 140, 170);
+	color: rgb(255, 255, 255);
+	padding: 15px 40px;
+	border-radius: 5%;
+}
+
+.block ul li i {
+    font-size: 40px;
+    color: #355872;}
+
+
+.block ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;}
+
+.block ul li i:hover {
+    color: #740a03;}
+
+h1{
+	font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;}
+  
+h2{
+	font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+h2:hover{
+	color: rgb(116, 10, 3);}
+h3:hover{
+	color: rgb(192, 133, 82);}
+
+a:hover{
+	color: rgb(242, 234, 224);
+}
+
+@media (max-width: 760px) {
+    .container {
+        width: 85%;
+        margin: 0 auto;}
+
+       }
+@media (max-width: 480px) {
+    .container {
+        width: 92%;}
+    
+    .block {
+        padding: 25px;}
+
+    h1 {
+        font-size: 26px;}
+   }
+
+@media (max-width: 500px) {
+.container{
+	width: 80%;
+  margin: 0 auto;}
+}
+
+
+
+
